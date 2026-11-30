@@ -1,7 +1,7 @@
 # PyPI distribution of the plugin and its exact version: the version is the image's. Keep these two
 # lines together, in this order: Renovate reads them as a pair.
 name = "netbox-security"
-version = "1.6.9"
+version = "1.6.10"
 # Entry to add to NetBox's PLUGINS.
 module = "netbox_security"
 homepage = "https://github.com/andy-shady-org/netbox-security"
