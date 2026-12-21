@@ -32,7 +32,7 @@ services:
       interval: 30s
 
   postgres:
-    image: postgres:19.0-alpine@sha256:2733e4d56b195916b8776e21c56d5505ad8a7c855cd8fba6ee0ec7a65a54e884
+    image: postgres:19.0-alpine@sha256:6b82e2d3451fb17269ec8993e3aaad8e02f8d729c8c207a0a3cb83a3e938b6b8
     environment:
       POSTGRES_DB: netbox
       POSTGRES_USER: netbox
