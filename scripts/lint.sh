@@ -8,7 +8,7 @@ cd "$root"
 # renovate: datasource=docker depName=koalaman/shellcheck
 shellcheck_version=v0.12.0@sha256:58f379f5dc85dd049c9795f66706745f7cf9c8638f5149f4a5b87c0d42de4149
 # renovate: datasource=docker depName=mstruebing/editorconfig-checker
-editorconfig_checker_version=4.0.2@sha256:2ba6232bfa0058f72f5f7d7816711590aa764afab1542af30b3ecb4553587918
+editorconfig_checker_version=4.1.0@sha256:497e2ac9684b4e4655b354931d2564b41444be894ec3b657e3df6e4d1fb69fe5
 
 docker=(docker run --rm -v "$root:/project:ro" -w /project)
 
